@@ -1,0 +1,3 @@
+C:/Users/maxou/Desktop/Dev/c++/projet logiciel de gestion/cmake-build-debug/CMakeFiles/projet_logiciel_de_gestion.dir
+C:/Users/maxou/Desktop/Dev/c++/projet logiciel de gestion/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/maxou/Desktop/Dev/c++/projet logiciel de gestion/cmake-build-debug/CMakeFiles/rebuild_cache.dir

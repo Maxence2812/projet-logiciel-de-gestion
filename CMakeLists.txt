@@ -1,9 +1,13 @@
 cmake_minimum_required(VERSION 4.0)
 project(projet_logiciel_de_gestion)
 
-set(CMAKE_CXX_STANDARD 20)
+set(CMAKE_CXX_STANDARD 14)
 
-add_executable(projet_logiciel_de_gestion main.cpp
-        utilisateur.cpp
+include_directories(.)
+
+add_executable(projet_logiciel_de_gestion
         gestion.cpp
-        gestion.cpp)
+        gestion.h
+        main.cpp
+        utilisateur.cpp
+        utilisateur.h)
